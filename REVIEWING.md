@@ -26,12 +26,13 @@ mathematical judgement, so the protocol is built to spend it only there.
 - Read every line of survey/paper-pass docs. Skim the flagged questions;
   those are written for you.
 
-## The review queue cap
+## The review queue
 
-At most about **3 items** await your review at once (across this repo and
-the notes repo's `review-queue.md`). If the queue is full, agents do
-verification and maintenance instead of producing more review-needing work.
-Muse keeps the queue current; you just work it down when you choose.
+No cap (Winston, 2026-12-10): agents put what needs review in the queue
+and he gets to it when he can. Muse keeps the queue current and ordered
+by what unblocks the most downstream work. (The notes repo's
+`review-queue.md` cap of about 3 still applies there unless Winston
+lifts it.)
 
 ## How to review an item
 
