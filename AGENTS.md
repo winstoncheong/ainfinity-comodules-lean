@@ -12,3 +12,7 @@
   committer Winston Cheong <2002407+winstoncheong@users.noreply.github.com>,
   trailer `Model: <provider>/<model-id>, Harness: <harness>, Thinking: <level>`.
 - Work on `agent/<slug>` branches, land via PR. No force-push.
+- Markdown math must render on GitHub: no paper-preamble macros
+  (\nodA, \infbar, ...), no \operatorname, no \tag. Expand to standard
+  commands; use \mathrm{...} for operators and \text{(label)} for
+  equation labels. (Learned 2026-12-10, PRs #9/#10.)
