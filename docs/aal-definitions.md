@@ -129,7 +129,7 @@ $`d_{(i+k)i} \colon A^{i+k} \to A^i`$,
 Pictorially (AAL (3.2)): $`\cdots \to A^4 \to A^3 \to A^2 \xrightarrow{m_2} A`$
 with higher arrows $`m_3, m_4 - Am_3 - m_3A`$, etc. (see paper diagram).
 
-**Definition (AAL Def. 3.1.2).** $`(A, m_i)`$ is an *$`A_{\infty}`$-algebra in $`{\mathcal{A}}`$*
+**Definition (AAL Def. 3.1.2).** $`(A, m_i)`$ is an $`A_{\infty}`$-*algebra in* $`{\mathcal{A}}`$
 if $`{B^{{\text{na}}}_\infty}(A)`$ is a twisted complex over $`{\mathcal{A}}`$.
 
 Comparison with the classical definition (Lefèvre Déf. 1.2.1.1):
@@ -141,7 +141,7 @@ Comparison with the classical definition (Lefèvre Déf. 1.2.1.1):
   differentials. Hence $`A_{\infty}`$-structures on $`A`$ are in bijection with
   differentials on $`\bigoplus_{i\ge1}(A[1])^i`$ extending the internal one
   (Lefèvre Lemme 1.2.2.1 generalized).
-- **Corollary (AAL Cor. 3.1.4).** For $`{\mathcal{A}} = {\mathbf{Mod}\text{-}k}`$ or $`k_S`$-$`\mod`$-$`k_S`$,
+- **Corollary (AAL Cor. 3.1.4).** For $`{\mathcal{A}} = {\mathbf{Mod}\text{-}k}`$ or $`k_S`$-$`\mathrm{mod}`$-$`k_S`$,
   AAL Def. 3.1.2 $`\iff`$ Lefèvre's definition $`\iff`$ coderivation-squared-zero.
 - **Proposition (AAL Prop. 3.1.5).** The twisted-complex conditions for the
   arrows $`m_i \colon A^i \to A`$ are exactly
@@ -210,7 +210,7 @@ $`(-1)^{j(i-1)} f_{k+1}\otimes\mathrm{Id}^{i-1}`$ (right);
 $`A^{i+k-1}\otimes E \to A^{i-1}\otimes F`$:
 $`(-1)^{(j+k)(i-1)}\mathrm{Id}^{i-1}\otimes f_{k+1}`$ (left).
 
-**DG categories $`{{\mathbf{Nod}_{\infty}}\text{-}A}`$, ${A\text{-}{\mathbf{Nod}_{\infty}}}** (AAL §3.2): objects = modules; hom complexes
+**DG categories $`{{\mathbf{Nod}_{\infty}}\text{-}A}`$, $`{A\text{-}{\mathbf{Nod}_{\infty}}}`$** (AAL §3.2): objects = modules; hom complexes
 = $`A_{\infty}`$-morphisms with differential/composition induced from the bar
 constructions; identity = $`(f_1=\mathrm{Id}, f_{\ge2}=0)`$.
 
@@ -285,7 +285,7 @@ $`(a_{ij},\alpha_{ijkl}) \mapsto (a_{ij},(-1)^{ij+kl}\alpha_{ijkl})`$).
 - **$`H`$-unital**: $`{B^{{\text{na}}}_\infty}(A)`$ null-homotopic in $`{\mathrm{Pre\text{-}Tr}^{-}}({\mathcal{A}})`$.
   Strict $`\Rightarrow`$ $`H`$-unital (contracting homotopy $`\eta\otimes\mathrm{Id}^i`$);
   weak $`\not\Rightarrow`$ $`H`$ in general (Lefèvre's proof via minimal models
-  fails outside $`k`$-$`\mod`$-$`k`$; Cor. 4.1.2.7 does not generalize).
+  fails outside $`k`$-$`\mathrm{mod}`$-$`k`$; Cor. 4.1.2.7 does not generalize).
 - **Strongly homotopy unital** (AAL Def. 4.1.3): $`\eta`$ plus degree-$`(-1)`$
   endomorphisms $`h^r_\bullet`$ (in $`{{\mathbf{Nod}_{\infty}}\text{-}A}`$), $`h^l_\bullet`$ (in $`{A\text{-}{\mathbf{Nod}_{\infty}}}`$) with
 
@@ -336,12 +336,12 @@ $`(a_{ij},\alpha_{ijkl}) \mapsto (a_{ij},(-1)^{ij+kl}\alpha_{ijkl})`$).
       \circ \alpha_1.
 ```
 
-  Well-defined $``A_{\infty}``$-category (Lemma 4.4.2); $f_\bullet \colon   {\mathcal{K}\mathcal{S}(A)} \to {\mathbf{Free}\text{-}A}$` is an `$A_{\infty}$-quasi-equivalence for strongly
+  Well-defined $`A_{\infty}`$-category (Lemma 4.4.2); $`f_\bullet \colon {\mathcal{K}\mathcal{S}(A)} \to {\mathbf{Free}\text{-}A}`$ is an $`A_{\infty}`$-quasi-equivalence for strongly
   homotopy unital $`A`$ (Thm. 4.4.4).
 - **Derived category** (AAL Def. 5.1.1): $`D(A)`$ = triangulated cocomplete hull
   of $`H^0({{\mathbf{Nod}_{\infty}^{hu}}\text{-}A})`$ in $`H^0({\mathbf{Nod}_{\infty}}\text{-}A^{{\mathcal{B}}})`$; $`D_c(A)`$ = compacts.
   $`H`$-unital $`A`$: $`D(A)`$ = hull of free modules (Prop. 5.2.1).
-  Strongly homotopy unital $``A``$: $D_c(A) \simeq D_c(\mathbf{Free}_S\text{-}A) \simeq   D_c(\mathcal{K}\mathcal{S}_S(A))$` for compact generators `$S$ (Thm. 5.3.x);
+  Strongly homotopy unital $`A`$: $`D_c(A) \simeq D_c(\mathbf{Free}_S\text{-}A) \simeq D_c(\mathcal{K}\mathcal{S}_S(A))`$ for compact generators $`S`$ (Thm. 5.3.x);
   $`A_{\infty}`$-quasi-isomorphism $`\Rightarrow`$ $`D`$-equivalence (Cor.).
 
 ## 10. $`A_{\infty}`$-coalgebras (AAL §6.1)
@@ -364,9 +364,9 @@ $`C^{i+1}`$ in degree $`+i`$, degree $`1-k`$ maps $`d_{i(i+k)} \colon C^i\to C^{
 ```
 
 i.e. the *same formula as (3.1)* with $`m \rightsquigarrow \Delta`$, but arrows
-reversed ($`\underset{{\text{deg.0}}}{C} \xrightarrow{\Delta_2} C^2 \rightrightarrows C^3 \to \cdots`$` with higher maps `$\Delta_3$`, `$-C\Delta_3-\Delta_3C$, …).
+reversed ($`\underset{{\text{deg.0}}}{C} \xrightarrow{\Delta_2} C^2 \rightrightarrows C^3 \to \cdots`$ with higher maps $`\Delta_3`$, $`-C\Delta_3-\Delta_3C`$, …).
 
-**Definition (AAL Def. 6.1.2).** $`(C,\Delta_i)`$ is an *$`A_{\infty}`$-coalgebra*
+**Definition (AAL Def. 6.1.2).** $`(C,\Delta_i)`$ is an $`A_{\infty}`$-*coalgebra*
 if $`{B^{{\text{na}}}_\infty}(C)`$ is a twisted complex (over $`{\mathcal{A}}`$, relative to fixed $`{\mathcal{B}}`$).
 
 **Morphisms** (AAL §6.1): $`f_i \colon C \to D^i`$ degree $`1-i`$; cobar-construction
@@ -478,7 +478,7 @@ both degree $`1-i`$, such that
 2. the $`\eta_i`$ are the $`\mathrm{Id} \to C^iA`$ differentials of a twisted complex
    (AAL (7.1)) whose $`C^{i-1}A \to C^{k+i-1}A`$ differentials are
    $`(-1)^{(i-1)(k+1)}(\sum_{j\ge1}(-1)^{jk}C^{i-j-1}\Delta_{k+1}C^{j-1}A +    C^{i-1}r_{k+1})`$ with
-   $`r_{k+1} = \sum_{k_1+\dots+k_n=k} C^k m_{n+1}\circ\cdots\circ\eta_{k_1}A    \colon A \to C^kA`$` — i.e. `$\mathrm{Id}\oplus A$` with a `$C$`-comodule–`$A$-module
+   $`r_{k+1} = \sum_{k_1+\dots+k_n=k} C^k m_{n+1}\circ\cdots\circ\eta_{k_1}A    \colon A \to C^kA`$ — i.e. $`\mathrm{Id}\oplus A`$ with a $`C`$-comodule–$`A`$-module
    structure extending $`A`$'s, $`\mathrm{Id}`$ carrying the zero structure;
 3. dually, the $`\epsilon_i`$ give $`C`$ an $`A`$-module–$`C`$-comodule structure
    via $`p_{k+1} = \sum \epsilon_{k_n}C\circ\cdots\circ A^i\Delta_n    \colon A^kC \to C`$ (AAL §7.1).
@@ -506,7 +506,7 @@ $`C \dashv A`$ homotopy adjoint as above. Then
 D_c(C) \simeq D_c(A),
 ```
 
-via $``D_c(A) \simeq D_c(\mathcal{K}\mathcal{S}_S(A))``$ (§9), $D_c(C) \simeq D_c(\mathrm{co}\mathcal{K}\mathcal{S}_S(C))$` (§12), and the `$A_{\infty}$-quasi-equivalence
+via $`D_c(A) \simeq D_c(\mathcal{K}\mathcal{S}_S(A))`$ (§9), $`D_c(C) \simeq D_c(\mathrm{co}\mathcal{K}\mathcal{S}_S(C))`$ (§12), and the $`A_{\infty}`$-quasi-equivalence
 $`E_\bullet \colon \mathrm{co}\mathcal{K}\mathcal{S}_S(C) \to \mathcal{K}\mathcal{S}_S(A)`$ ($`E = \mathrm{Id}`$ on objects):
 
 ```math
