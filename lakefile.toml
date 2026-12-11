@@ -1,0 +1,20 @@
+name = "AInfinityComodules"
+defaultTargets = ["AInfinityComodules"]
+
+# Mathlib pinned to the exact commit used by the Tau Ceti checkout this
+# project builds against (see Tau Ceti's lake-manifest.json). Keep in sync
+# with Tau Ceti deliberately, never silently.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+
+# Tau Ceti: foundation (A-infinity tree, DG twisted objects). Resolves via
+# the sibling checkout (`~/workspace/tau-ceti`).
+[[require]]
+name = "TauCeti"
+path = "../tau-ceti"
+
+[[lean_lib]]
+name = "AInfinityComodules"
+globs = ["AInfinityComodules.*"]
