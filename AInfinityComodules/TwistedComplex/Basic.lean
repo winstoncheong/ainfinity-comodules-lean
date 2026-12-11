@@ -1,9 +1,15 @@
-import Mathlib.Algebra.Module.Pi
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import Mathlib.Algebra.BigOperators.GroupWithZero.Action
-import Mathlib.Algebra.Homology.HomologicalComplex
-import Mathlib.Algebra.Category.ModuleCat.Basic
+module
+
+public import Mathlib.Algebra.Module.Pi
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Action
+public import Mathlib.Algebra.Homology.HomologicalComplex
+public import Mathlib.Algebra.Category.ModuleCat.Basic
+
+public import Mathlib.Algebra.Ring.Defs
+
+public section
 
 /-!
 # Finite twisted complexes of complexes over a ring
@@ -82,6 +88,7 @@ abbrev Total (p : ℤ) : Type u :=
 
 /-- The total differential `D = d + δ`:
 `(D f) j = d (f j) + ∑ i, δ i j (f i)`. -/
+@[expose]
 noncomputable def totalDiff (p : ℤ) : Total R T p →ₗ[R] Total R T (p + 1) where
   toFun f j := T.d j p (f j) + ∑ i, T.δ i j p (f i)
   map_add' f g := by
