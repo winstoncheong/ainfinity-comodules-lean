@@ -16,3 +16,6 @@
   (\nodA, \infbar, ...), no \operatorname, no \tag. Expand to standard
   commands; use \mathrm{...} for operators and \text{(label)} for
   equation labels. (Learned 2026-12-10, PRs #9/#10.)
+- Use GitHub backtick math: inline $`...`$ and fenced ```math blocks.
+  Plain $...$ lets Markdown eat underscores/asterisks and turns \,
+  into commas. (Learned 2026-12-10, PR #12.)
