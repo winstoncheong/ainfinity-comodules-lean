@@ -17,7 +17,7 @@ Formalize, in Lean 4:
    Anno–Logvinenko program on bar categories / derived
    module–comodule equivalence toward a DG Barr–Beck construction.
 
-This material was Winston Cheong's unfinished thesis project at
+This material is related to Winston Cheong's unfinished thesis project at
 Kansas State, under his former advisor Rina Anno.
 
 ## How the work is done
