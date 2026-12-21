@@ -1,0 +1,11 @@
+name = "ainfinity-comodules-lean"
+version = "0.1.0"
+defaultTargets = ["AInfinityComodules"]
+
+[[require]]
+name = "TauCeti"
+path = "../tau-ceti"
+
+[[lean_lib]]
+name = "AInfinityComodules"
+globs = ["AInfinityComodules.*"]
